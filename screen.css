@@ -1,0 +1,42 @@
+/* All coordinates are in the 1664 x 936 master. Screen content is scaled with the plate. */
+#subtitle{position:absolute;bottom:62px;left:50%;transform:translateX(-50%);white-space:nowrap;color:#fff;font-size:37px;font-weight:510;line-height:1.25;text-shadow:0 2px 4px #000;background:#080a0acc;padding:8px 20px;border-radius:7px;pointer-events:none}
+#subtitle:empty{display:none}#player:not(.idle) #subtitle{bottom:148px}
+#titles .loc{position:absolute;left:100px;bottom:156px;text-shadow:0 2px 14px #0009;color:white}
+.loc small,.promise small{display:block;font-size:23px;letter-spacing:5px;text-transform:uppercase;font-weight:600}
+.loc strong{font-size:67px;letter-spacing:-3px;font-weight:530}.loc small:before{display:inline-block;content:"";width:35px;vertical-align:middle;margin:0 14px 5px 0;height:3px;background:var(--green)}
+#titles .promise{position:absolute;left:78px;top:315px;color:white;font-size:59px;font-weight:510;line-height:1.01;letter-spacing:-2.5px;text-shadow:0 2px 20px #0003}
+.promise b{font-size:103px;color:var(--green);font-weight:570;letter-spacing:-6px}
+#titles .closing{position:absolute;text-align:center;inset:0;top:191px}.closing h2{font-size:124px;letter-spacing:-7px;font-weight:530}.closing em{display:block;font-size:115px;letter-spacing:-3.5px;margin:17px 0 63px}.closing .brand{justify-content:center;font-size:35px;gap:14px}
+.wash{position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,12,12,.82),rgba(2,12,12,.5) 24%,transparent 42%)}.wash.station{background:linear-gradient(38deg,#000a,transparent 37%)}
+.mobile{width:360px;height:790px;position:absolute;transform-origin:top left;border-radius:36px;overflow:hidden;background:#f2eee5;color:#131a19;font:18px/1.24 Arial,sans-serif;box-shadow:inset 0 0 5px #19120660;pointer-events:none}
+.mobile:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,#efebe41c,#0000 45%,#293d3b09);box-shadow:inset 0 0 5px #1912063b;border-radius:inherit}
+.mobile svg{width:22px;height:22px}.status,.contact,.composer,.compose,.signals,.avatar,.receipt,.dots,.secure{display:flex;align-items:center}
+.status{position:relative;background:#fff;justify-content:space-between;font-size:15px;padding:6px 24px 0 28px;height:42px;font-weight:bold}.signals{gap:5px;font-size:13px}.signals svg{width:19px;height:18px}
+.status:before{position:absolute;content:"";width:24px;height:24px;border-radius:50%;left:calc(50% - 12px);top:10px;background:radial-gradient(circle at 53% 44%,#233547 0,#071320 17%,#030706 40%,#191d1f 73%);box-shadow:0 0 0 1px #2b3236}
+.contact{gap:9px;background:white;padding:3px 9px 10px;box-shadow:0 1px 3px #0002;position:relative;z-index:1;height:68px}.avatar{background:#0a785e;border-radius:100%;width:44px;height:44px;justify-content:center;color:white}.avatar svg{width:26px;height:26px}.contact strong{font-size:18.5px;white-space:nowrap}.contact small{font-size:14px;display:block;margin-top:2px;color:#485450}.contact .who{flex:1}
+.thread{position:absolute;inset:110px 0 0;background-color:#f1ece2;background-image:url(doodles.svg);background-size:164px 153px;padding:0 11px}
+.today{font-size:14px;background:#fff;color:#4b5456;text-align:center;border-radius:9px;width:max-content;margin:18px auto 13px;padding:6px 13px;box-shadow:0 1px 1px #14201e20}
+.secure{background:#fff1c5;color:#564e37;margin:auto;width:91%;padding:9px 14px;border-radius:10px;font-size:14px;text-align:center;justify-content:center;gap:7px}.secure svg{width:15px;height:16px}
+.chat{position:relative;margin-top:24px}.bubble{border-radius:13px;width:fit-content;max-width:89%;padding:10px 13px 7px;font-size:25px;line-height:1.23;letter-spacing:-.4px;background:white;box-shadow:0 1px 2px #00140d2b;position:relative;transform-origin:top left;margin-bottom:9px;overflow-wrap:break-word}.bubble:before{content:"";position:absolute;top:0;left:-7px;border-top:12px solid white;border-left:9px solid transparent}.out{margin-left:auto;background:#d8fdd0;transform-origin:top right;border-top-right-radius:0}.out:before{left:auto;right:-7px;border:0;border-top:12px solid #d8fdd0;border-right:9px solid transparent}.in,.dots{border-top-left-radius:0}.receipt{justify-content:flex-end;color:#606c68;font-size:14px;gap:4px;height:18px;margin-top:4px;letter-spacing:0}.ticks{display:flex;color:#3288bd}.ticks svg{height:20px}.dots{padding:16px 18px;gap:6px;position:absolute;z-index:1}.dots i{background:#82918e;width:8px;height:8px;border-radius:50%}
+.composer{position:absolute;left:6px;right:6px;gap:5px;bottom:24px;align-items:flex-end}.compose{position:relative;min-height:52px;background:white;border-radius:26px;gap:8px;padding:10px 12px;color:#6c7576;box-shadow:0 1px 2px #0002;flex:1}.compose .message{flex:1;min-width:0;font-size:20px;line-height:25px;color:#161e21;overflow-wrap:anywhere}.message:empty:before{content:"Message";color:#757e7c}.typing .message:after{content:"";border-left:2px solid #078361}.send{background:#16895d;color:white;width:50px;height:50px;border-radius:50%;display:grid;place-items:center}
+.keyboard{position:absolute;bottom:0;width:100%;background:#e2e6ea;padding:7px 3px 23px}.keyrow{display:flex;justify-content:center;gap:4px;margin:6px 0}.keyrow i{border-radius:6px;width:31px;height:41px;display:grid;place-items:center;color:#232929;background:#fff;box-shadow:0 1px 1px #0002;font-style:normal;font-size:19px}.keyrow i.dark{background:#c5cdd4;width:45px}.keyrow i.space{width:173px;font-size:14px}.keyrow i.press{background:#9cc3b3;transform:translateY(-5px)}.keyboard .words{text-align:center;font-size:16px;padding:5px;color:#3c4948;word-spacing:13px}
+.gesture{position:absolute;bottom:7px;width:116px;height:4px;border-radius:8px;background:#192824;left:122px}
+@container(max-width:750px){#subtitle{font-size:47px;bottom:36px}#player:not(.idle) #subtitle{bottom:26%}}
+
+#cover:before{mask-image:linear-gradient(to right,transparent 11%,#000 30%)}
+@media(max-width:652px){
+ #player:not(:fullscreen):not(.cinema){height:calc(51.75vw + 55px);aspect-ratio:auto}
+}
+@container(max-width:600px){
+ #player #stage{top:calc(50% - 27.5px)}
+ #player #toolbar{height:55px;background:#121816;padding:0 8px 3px;opacity:1}
+ #player #toolbar *{pointer-events:auto}
+ #player:not(.idle) #subtitle,#subtitle{font-size:48px;bottom:24px}
+ #titles .promise{font-size:53px;left:43px}
+ #titles .loc{left:56px}
+ #titles .loc small{font-size:35px}
+ .bubble{font-size:27px}
+ .coverCopy{top:13%}
+ #start{margin-top:55px}
+ .camera .message{font-size:24px}
+}
